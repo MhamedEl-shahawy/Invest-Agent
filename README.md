@@ -32,7 +32,7 @@ Node.js TypeScript multi-agent stock analysis platform exposing a **LangGraph.js
 1. Clone and install:
 
    ```bash
-   npm install --legacy-peer-deps
+   npm install
    ```
 
 2. Copy env and add your keys:
