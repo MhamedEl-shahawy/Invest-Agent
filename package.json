@@ -1,0 +1,37 @@
+{
+  "name": "invest-agent-api",
+  "version": "1.0.0",
+  "description": "Financial Agent Platform - multi-agent stock analysis via MCP and REST",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "mcp:stdio": "tsx src/mcp/stdio.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["financial", "agent", "mcp", "langgraph", "stock"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/core": "^0.3.0",
+    "@langchain/google-genai": "^0.1.0",
+    "@langchain/langgraph": "^0.2.0",
+    "@langchain/langgraph-supervisor": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@hono/node-server": "^1.19.0",
+    "dotenv": "^16.4.0",
+    "hono": "^4.0.0",
+    "yahoo-finance2": "^2.11.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
